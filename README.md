@@ -1,6 +1,7 @@
 # P1-TQA
 Week 1 project at Tuwaiq Academy
 Parking Management System:
+
 Check out: https://parking-system.streamlit.app/
 
 This README explains the full logic, structure, and workflow of the
